@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Duyurular | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="duyurular" data-kok="../" data-baslik="Duyurular" data-aciklama="Ana sayfadaki ve Duyurular sayfasındaki ilanlar" data-site="duyurular.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <!-- Liste -->
+                <section class="adm-panel" id="liste-gorunum" aria-labelledby="liste-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="liste-baslik">Tüm duyurular</h2><p>Sitede en yeniden en eskiye sıralanır. Ana sayfada en yeni beşi görünür.</p></div>
+                        <button type="button" class="myg-btn" id="yeni-duyuru"><i class="fas fa-plus" aria-hidden="true"></i> Yeni duyuru</button>
+                    </div>
+                    <div class="adm-tablo-kap">
+                        <table class="adm-tablo">
+                            <thead><tr><th scope="col">Tarih</th><th scope="col">Kategori</th><th scope="col">Başlık</th><th scope="col" class="ortala">Ek</th><th scope="col" class="sag"><span class="sr-only">İşlemler</span></th></tr></thead>
+                            <tbody id="duyuru-tablo"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Ekle / düzenle -->
+                <section class="adm-panel" id="duzenle-gorunum" hidden aria-labelledby="form-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="form-baslik">Yeni duyuru</h2><p>Yıldızlı alanlar zorunlu. Kaydettiğinizde duyuru sitede hemen yayınlanır.</p></div>
+                        <button type="button" class="adm-btn-metin" id="listeye-don">Listeye dön</button>
+                    </div>
+                    <form class="myg-form adm-form" id="duyuru-formu" novalidate>
+                        <div class="alan">
+                            <label for="d-baslik">Başlık *</label>
+                            <input id="d-baslik" type="text" maxlength="110" required aria-describedby="d-baslik-hata">
+                            <p class="hata" id="d-baslik-hata"></p>
+                        </div>
+                        <div class="form-satir">
+                            <div class="alan">
+                                <label for="d-kategori">Kategori</label>
+                                <select id="d-kategori"><option>Duyuru</option><option>Kampanya</option><option>Fırsat</option><option>Etkinlik</option></select>
+                            </div>
+                            <div class="alan">
+                                <label for="d-tarih">Yayın tarihi</label>
+                                <input id="d-tarih" type="date" required>
+                            </div>
+                        </div>
+                        <div class="alan">
+                            <label for="d-ozet">Kısa açıklama *</label>
+                            <textarea id="d-ozet" rows="2" maxlength="220" required aria-describedby="d-ozet-hata d-ozet-yardim" style="min-height:80px"></textarea>
+                            <div class="alan-alt"><p class="yardim" id="d-ozet-yardim">Ana sayfadaki listede ve Duyurular sayfasında görünür.</p><span class="sayac" id="d-ozet-sayac">0 / 220</span></div>
+                            <p class="hata" id="d-ozet-hata"></p>
+                        </div>
+                        <div class="alan">
+                            <span class="d-block font-weight-bold mb-2" id="d-icerik-etiket" style="color:var(--murekkep);font-size:15.5px">İçerik</span>
+                            <div id="d-icerik" aria-labelledby="d-icerik-etiket"></div>
+                            <p class="yardim">Duyuruya tıklanınca açılan pencerede görünür. Kalın, italik, liste ve bağlantı kullanabilirsiniz.</p>
+                        </div>
+
+                        <hr class="adm-ayirici">
+                        <h3>Kapak görseli</h3>
+                        <p class="bolum-not">Duyuru penceresinin üstünde görünür. Yüklediğiniz resim tarayıcıda 1400 piksele küçültülür.</p>
+                        <div class="adm-yukle" style="grid-template-columns:1fr">
+                            <label class="adm-yukle-kutu resim" id="kapak-kutu"><input type="file" accept="image/*" id="d-kapak"><i class="far fa-image" aria-hidden="true"></i><strong>Kapak görseli seç</strong><span>ya da buraya sürükleyin (JPG, PNG, WebP)</span></label>
+                        </div>
+                        <div class="adm-resim-onizleme" id="kapak-onizleme"></div>
+
+                        <hr class="adm-ayirici">
+                        <h3>Ekler</h3>
+                        <p class="bolum-not">Duyuru penceresinde indirilebilir dosya olarak listelenir. PDF ve Word için en fazla 1,5 MB.</p>
+                        <div class="adm-yukle">
+                            <label class="adm-yukle-kutu pdf"><input type="file" accept=".pdf,application/pdf" multiple data-tur="pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i><strong>PDF ekle</strong><span>Koşullar, broşür, takvim</span></label>
+                            <label class="adm-yukle-kutu word"><input type="file" accept=".doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple data-tur="word"><i class="fas fa-file-word" aria-hidden="true"></i><strong>Word belgesi ekle</strong><span>Başvuru ya da kayıt formu</span></label>
+                            <label class="adm-yukle-kutu resim"><input type="file" accept="image/*" multiple data-tur="resim"><i class="fas fa-file-image" aria-hidden="true"></i><strong>Resim ekle</strong><span>Afiş, fotoğraf</span></label>
+                        </div>
+                        <ul class="adm-ek-liste" id="ek-liste" aria-live="polite"></ul>
+
+                        <div class="adm-form-alt">
+                            <button type="submit" class="myg-btn" id="d-kaydet">Kaydet ve yayınla</button>
+                            <button type="button" class="myg-btn myg-btn-ikincil" id="d-onizle"><i class="far fa-eye" aria-hidden="true"></i> Sitedeki gibi önizle</button>
+                            <span class="bosluk"></span>
+                            <button type="button" class="myg-btn adm-btn-tehlike myg-btn-kucuk" id="d-sil" hidden><i class="far fa-trash-alt" aria-hidden="true"></i> Duyuruyu sil</button>
+                        </div>
+                    </form>
+                </section>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/duyuru-modal.js"></script>
+    <script src="../assets/js/myg/admin-duyurular.js"></script>
+</body>
+</html>

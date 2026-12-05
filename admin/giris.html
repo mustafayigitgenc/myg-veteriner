@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Giriş | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="giris" data-kok="../">
+    <main class="adm-giris" id="icerik">
+        <div class="gorsel-taraf">
+            <img src="../assets/img/logo/logo.svg" alt="MYG Veteriner Kliniği" width="225" height="54">
+            <div class="kedi-maske" style="background-image:url('../assets/img/myg/kedi-1.jpg')" aria-hidden="true"></div>
+            <p>Duyuru, hizmet, slider ve sayfa içeriklerini buradan güncelleyebilirsiniz. Yaptığınız değişiklikler siteye hemen yansır.</p>
+        </div>
+        <div class="form-taraf">
+            <form class="myg-form adm-form" id="giris-formu" novalidate>
+                <h1>Yönetim paneli</h1>
+                <p class="mb-30">Devam etmek için giriş yapın.</p>
+                <div class="hata-kutu" id="giris-hata" role="alert" hidden></div>
+                <div class="alan">
+                    <label for="g-kul">Kullanıcı adı</label>
+                    <input id="g-kul" type="text" autocomplete="username" required>
+                </div>
+                <div class="alan">
+                    <label for="g-sifre">Şifre</label>
+                    <input id="g-sifre" type="password" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="myg-btn d-flex w-100 mt-10">Giriş yap</button>
+                <p class="ipucu">Bu bir tasarım prototipidir. Demo hesabı: <code>admin</code> / <code>myg2026</code></p>
+                <p class="mt-20"><a href="../index.html">Siteye dön</a></p>
+            </form>
+        </div>
+    </main>
+
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/admin-giris.js"></script>
+</body>
+</html>

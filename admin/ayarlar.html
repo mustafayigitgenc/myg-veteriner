@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Yedek ve ayarlar | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="ayarlar" data-kok="../" data-baslik="Yedek ve ayarlar" data-aciklama="İçeriği dışa aktarın, geri yükleyin ya da varsayılana döndürün" data-site="index.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <div class="adm-izgara">
+                    <section class="adm-panel s-6" aria-labelledby="yedek-baslik">
+                        <h2 id="yedek-baslik" class="mb-10">Yedek al</h2>
+                        <p>Paneldeki bütün içeriği (duyurular, ekler, hizmetler, sayfalar, mesajlar) tek bir JSON dosyası olarak indirir. Başka bir bilgisayarda geri yükleyebilirsiniz.</p>
+                        <button type="button" class="myg-btn" id="disa-aktar"><i class="fas fa-download" aria-hidden="true"></i> Yedeği indir</button>
+                    </section>
+                    <section class="adm-panel s-6" aria-labelledby="geri-baslik">
+                        <h2 id="geri-baslik" class="mb-10">Yedekten geri yükle</h2>
+                        <p>Daha önce indirdiğiniz yedek dosyasını seçin. Mevcut içeriğin üzerine yazılır.</p>
+                        <label class="myg-btn myg-btn-ikincil" style="cursor:pointer"><i class="fas fa-upload" aria-hidden="true"></i> Yedek dosyası seç<input type="file" accept=".json,application/json" id="ice-aktar" class="sr-only"></label>
+                    </section>
+                    <section class="adm-panel s-12" aria-labelledby="degisen-baslik">
+                        <div class="adm-panel-baslik"><div><h2 id="degisen-baslik">Değiştirilen bölümler</h2><p>Panelden düzenlenen bölümler. Bir bölümü ilk hâline döndürebilirsiniz.</p></div>
+                            <button type="button" class="myg-btn adm-btn-tehlike myg-btn-kucuk" id="hepsini-sifirla">Tüm içeriği ilk hâline döndür</button></div>
+                        <div class="adm-tablo-kap"><table class="adm-tablo"><thead><tr><th scope="col">Bölüm</th><th scope="col">Durum</th><th scope="col">Boyut</th><th scope="col" class="sag"><span class="sr-only">İşlem</span></th></tr></thead><tbody id="bolum-tablo"></tbody></table></div>
+                    </section>
+                    <section class="adm-panel s-12" aria-labelledby="nasil-baslik">
+                        <h2 id="nasil-baslik" class="mb-10">Panel nasıl çalışıyor?</h2>
+                        <p>Bu sitede sunucu tarafı kod yoktur. Paneldeki değişiklikler tarayıcınızın yerel depolama alanına (localStorage) kaydedilir ve aynı tarayıcıda açılan site sayfaları içeriği oradan okur. Gerçek bir kurulumda kaydetme işlemi bir sunucu API'sine bağlanır; panelin arayüzü değişmeden kullanılabilir.</p>
+                    </section>
+                </div>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/admin-ayarlar.js"></script>
+</body>
+</html>

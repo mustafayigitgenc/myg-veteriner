@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Hizmetler ve ücretler | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="hizmetler" data-kok="../" data-baslik="Hizmetler ve ücretler" data-aciklama="Hizmet detay sayfaları, menü ve fiyat listesi buradan beslenir" data-site="hizmetlerimiz.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <section class="adm-panel" id="liste-gorunum" aria-labelledby="liste-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="liste-baslik">Hizmetler</h2><p>Buradaki sıra; menüde, fiyat listesinde ve Hizmetlerimiz sayfasında kullanılır.</p></div>
+                        <button type="button" class="myg-btn" id="yeni-kayit"><i class="fas fa-plus" aria-hidden="true"></i> Yeni hizmet</button>
+                    </div>
+                    <div class="adm-tablo-kap">
+                        <table class="adm-tablo">
+                            <thead><tr><th scope="col">Görsel</th><th scope="col">Hizmet</th><th scope="col" class="sag">Başlangıç ücreti</th><th scope="col">Süre</th><th scope="col" class="sag"><span class="sr-only">İşlemler</span></th></tr></thead>
+                            <tbody id="kayit-tablo"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="adm-panel" id="duzenle-gorunum" hidden aria-labelledby="form-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="form-baslik">Yeni hizmet</h2><p>Detay sayfasında özellikler, açıklama, ücret ve görseller birlikte gösterilir.</p></div>
+                        <button type="button" class="adm-btn-metin" id="listeye-don">Listeye dön</button>
+                    </div>
+                    <form class="myg-form adm-form" id="kayit-formu" novalidate>
+                        <div class="alan"><label for="h-ad">Hizmet adı *</label><input id="h-ad" type="text" maxlength="60" required aria-describedby="h-ad-hata"><p class="hata" id="h-ad-hata"></p></div>
+                        <div class="alan"><label for="h-kisa">Kısa açıklama *</label><input id="h-kisa" type="text" maxlength="120" required aria-describedby="h-kisa-hata"><p class="yardim">Fiyat listesinde ve menü altındaki kartlarda görünür.</p><p class="hata" id="h-kisa-hata"></p></div>
+                        <div class="form-satir">
+                            <div class="alan"><label for="h-fiyat">Başlangıç ücreti (₺) *</label><input id="h-fiyat" type="number" min="0" step="50" required aria-describedby="h-fiyat-hata"><p class="hata" id="h-fiyat-hata"></p></div>
+                            <div class="alan"><label for="h-sure">Süre</label><input id="h-sure" type="text" maxlength="40" placeholder="Örneğin: 30–45 dakika"></div>
+                        </div>
+                        <div class="alan"><label for="h-fiyatnot">Ücret notu</label><input id="h-fiyatnot" type="text" maxlength="120" placeholder="Örneğin: Büyük ırklarda 1.400 ₺"></div>
+                        <div class="alan"><label for="h-aciklama">Açıklama</label><textarea id="h-aciklama" rows="6"></textarea><p class="yardim">Paragrafları boş bir satırla ayırın.</p></div>
+                        <div class="alan"><label for="h-ozellikler">Neler dahil?</label><textarea id="h-ozellikler" rows="5"></textarea><p class="yardim">Her satıra bir madde yazın.</p></div>
+                        <hr class="adm-ayirici">
+                        <h3>Görseller</h3>
+                        <p class="bolum-not">İlk görsel kapak olarak kullanılır. En fazla 4 görsel.</p>
+                        <div class="adm-yukle" style="grid-template-columns:1fr"><label class="adm-yukle-kutu resim"><input type="file" accept="image/*" multiple id="h-gorsel-yukle"><i class="far fa-image" aria-hidden="true"></i><strong>Görsel ekle</strong><span>JPG, PNG ya da WebP</span></label></div>
+                        <div class="adm-resim-onizleme" id="h-gorseller"></div>
+                        <div class="adm-form-alt">
+                            <button type="submit" class="myg-btn">Kaydet</button>
+                            <a class="myg-btn myg-btn-ikincil" id="h-sitede" href="#" target="_blank" rel="noopener" hidden><i class="fas fa-external-link-alt" aria-hidden="true"></i> Detay sayfasını aç</a>
+                            <span class="bosluk"></span>
+                            <button type="button" class="myg-btn adm-btn-tehlike myg-btn-kucuk" id="h-sil" hidden><i class="far fa-trash-alt" aria-hidden="true"></i> Hizmeti sil</button>
+                        </div>
+                    </form>
+                </section>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/admin-hizmetler.js"></script>
+</body>
+</html>

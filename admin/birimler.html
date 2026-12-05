@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Birimler | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="birimler" data-kok="../" data-baslik="Birimler" data-aciklama="Birimlerimiz sayfası ve birim detayları" data-site="birimlerimiz.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <section class="adm-panel" id="liste-gorunum" aria-labelledby="liste-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="liste-baslik">Birimler</h2><p>Birimlerimiz menüsü ve birim detay sayfaları buradan beslenir.</p></div>
+                        <button type="button" class="myg-btn" id="yeni-kayit"><i class="fas fa-plus" aria-hidden="true"></i> Yeni birim</button>
+                    </div>
+                    <div class="adm-tablo-kap">
+                        <table class="adm-tablo">
+                            <thead><tr><th scope="col">Görsel</th><th scope="col">Birim</th><th scope="col">Yeri</th><th scope="col">Sorumlu hekim</th><th scope="col" class="sag"><span class="sr-only">İşlemler</span></th></tr></thead>
+                            <tbody id="kayit-tablo"></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="adm-panel" id="duzenle-gorunum" hidden aria-labelledby="form-baslik">
+                    <div class="adm-panel-baslik">
+                        <div><h2 id="form-baslik">Yeni birim</h2></div>
+                        <button type="button" class="adm-btn-metin" id="listeye-don">Listeye dön</button>
+                    </div>
+                    <form class="myg-form adm-form" id="kayit-formu" novalidate>
+                        <div class="form-satir">
+                            <div class="alan"><label for="b-ad">Birim adı *</label><input id="b-ad" type="text" maxlength="50" required aria-describedby="b-ad-hata"><p class="hata" id="b-ad-hata"></p></div>
+                            <div class="alan"><label for="b-kat">Yeri</label><input id="b-kat" type="text" maxlength="40" placeholder="Örneğin: Birinci kat"></div>
+                        </div>
+                        <div class="alan"><label for="b-kisa">Kısa açıklama</label><input id="b-kisa" type="text" maxlength="140"></div>
+                        <div class="form-satir">
+                            <div class="alan"><label for="b-sorumlu">Sorumlu hekim</label><input id="b-sorumlu" type="text" maxlength="60"></div>
+                            <div class="alan"><label for="b-saat">Çalışma saatleri</label><input id="b-saat" type="text" maxlength="60"></div>
+                        </div>
+                        <div class="alan"><label for="b-aciklama">Açıklama</label><textarea id="b-aciklama" rows="5"></textarea><p class="yardim">Paragrafları boş bir satırla ayırın.</p></div>
+                        <div class="alan"><label for="b-imkanlar">Birimdeki olanaklar</label><textarea id="b-imkanlar" rows="4"></textarea><p class="yardim">Her satıra bir madde.</p></div>
+                        <div class="alan"><label for="b-yapilacaklar">Gelmeden önce yapılacaklar <span class="istege-bagli">isteğe bağlı</span></label><textarea id="b-yapilacaklar" rows="3"></textarea><p class="yardim">Doldurulursa birim sayfasında sarı bir uyarı kutusunda görünür (ör. acil servis).</p></div>
+                        <hr class="adm-ayirici">
+                        <h3>Görsel</h3>
+                        <div class="adm-yukle mt-10" style="grid-template-columns:1fr"><label class="adm-yukle-kutu resim"><input type="file" accept="image/*" id="b-gorsel-yukle"><i class="far fa-image" aria-hidden="true"></i><strong>Görsel seç</strong><span>JPG, PNG ya da WebP</span></label></div>
+                        <div class="adm-resim-onizleme" id="b-gorsel"></div>
+                        <div class="adm-form-alt">
+                            <button type="submit" class="myg-btn">Kaydet</button>
+                            <span class="bosluk"></span>
+                            <button type="button" class="myg-btn adm-btn-tehlike myg-btn-kucuk" id="b-sil" hidden><i class="far fa-trash-alt" aria-hidden="true"></i> Birimi sil</button>
+                        </div>
+                    </form>
+                </section>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/admin-birimler.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sayılarla MYG | MYG Veteriner Kliniği</title>
+    <meta name="description" content="MYG Veteriner Kliniği istatistikleri: hasta sayıları, hizmet dağılımı ve memnuniyet.">
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#0f766e">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="assets/css/myg.css">
+</head>
+<body data-sayfa="sayilarla-myg">
+    <!-- Header: assets/js/myg/layout.js tarafından tüm sayfalarda aynı şekilde oluşturulur -->
+    <header id="myg-header"></header>
+    <main id="icerik" tabindex="-1">
+        <div id="myg-sayfa-basligi" data-baslik="Sayılarla MYG" data-gorsel="assets/img/myg/kopek-3.jpg" data-aciklama="2019&#x27;dan bu yana hasta sayıları, hizmetler ve memnuniyet anketi."></div>
+        <!-- Özet sayılar -->
+        <section class="myg-bolum" aria-labelledby="ozet-baslik">
+            <div class="container">
+                <div class="myg-bolum-baslik">
+                    <div>
+                        <h2 id="ozet-baslik">2026'nın ilk on ayı</h2>
+                        <p id="guncelleme-notu"></p>
+                    </div>
+                </div>
+                <div class="myg-ozet" id="ozet-sayilar"></div>
+            </div>
+        </section>
+
+        <!-- Grafikler -->
+        <section class="myg-bolum myg-nane" aria-label="Grafikler">
+            <div class="container">
+                <div class="myg-grafikler">
+
+                    <figure class="myg-grafik genis" aria-labelledby="g1-baslik">
+                        <h3 id="g1-baslik">Yıllara göre muayene sayısı</h3>
+                        <p class="ozet-cumle">2019'dan bu yana muayene sayımız üç katına çıktı. 2026 değeri 31 Ekim'e kadardır.</p>
+                        <div class="tuval" style="height:300px"><canvas id="g-yillik" role="img" aria-label="Yıllara göre muayene sayısı çizgi grafiği"></canvas></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-yillik"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik" aria-labelledby="g2-baslik">
+                        <h3 id="g2-baslik">2026'da aylık muayene</h3>
+                        <p class="ozet-cumle">En yoğun ay temmuz oldu.</p>
+                        <div class="tuval" style="height:260px"><canvas id="g-aylik" role="img" aria-label="2026 yılında aylara göre muayene sayısı çubuk grafiği"></canvas></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-aylik"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik" aria-labelledby="g3-baslik">
+                        <h3 id="g3-baslik">2026'da aylık acil başvuru</h3>
+                        <p class="ozet-cumle">Yaz aylarında sıcak çarpması ve zehirlenmelerle acil başvurular artıyor.</p>
+                        <div class="tuval" style="height:260px"><canvas id="g-acil" role="img" aria-label="2026 yılında aylara göre acil başvuru sayısı çizgi grafiği"></canvas></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-acil"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik" aria-labelledby="g4-baslik">
+                        <h3 id="g4-baslik">Hastalarımız türe göre</h3>
+                        <p class="ozet-cumle">Hastalarımızın neredeyse yarısı kedi.</p>
+                        <div class="myg-bolumlu" id="g-tur"></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-tur"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik" aria-labelledby="g5-baslik">
+                        <h3 id="g5-baslik">Ekibimiz</h3>
+                        <p class="ozet-cumle" id="ekip-ozet"></p>
+                        <div class="myg-bolumlu" id="g-ekip"></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-ekip"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik genis" aria-labelledby="g6-baslik">
+                        <h3 id="g6-baslik">Hizmetlere göre işlem sayısı</h3>
+                        <p class="ozet-cumle">Muayeneden sonra en çok aşı ve kan tahlili yapıyoruz.</p>
+                        <div class="tuval" style="height:320px"><canvas id="g-hizmet" role="img" aria-label="Hizmetlere göre işlem sayısı yatay çubuk grafiği"></canvas></div>
+                        <details class="tablo-ac"><summary>Tablo olarak göster</summary><div id="t-hizmet"></div></details>
+                    </figure>
+
+                    <figure class="myg-grafik genis" aria-labelledby="g7-baslik">
+                        <h3 id="g7-baslik">Memnuniyet anketi</h3>
+                        <p class="ozet-cumle">Beş üzerinden ortalama puanlar, 1.240 yanıt. En düşük iki puan fiyat/performans ve bekleme süresinde. Beklemeyi azaltmak için 2027'de online randevuya geçiyoruz.</p>
+                        <ul class="myg-olcer" id="g-memnuniyet"></ul>
+                    </figure>
+                </div>
+                <p class="kucuk-not mt-30">Veriler klinik kayıt sistemimizden alınmıştır. Muayene sayılarına kontrol ve aşı muayeneleri dahildir. Bu sayfadaki veriler yönetim panelinden güncellenebilir.</p>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer: layout.js -->
+    <footer id="myg-footer"></footer>
+
+    <!-- Şablon (PetCare) kütüphaneleri -->
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <!-- MYG içerik yönetimi katmanı -->
+    <script src="assets/js/myg/data.js"></script>
+    <script src="assets/js/myg/store.js"></script>
+    <script src="assets/js/myg/layout.js"></script>
+    <script src="assets/js/vendor/chart.min.js"></script>
+    <script src="assets/js/myg/sayfa-istatistik.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/myg/ortak.js"></script>
+</body>
+</html>

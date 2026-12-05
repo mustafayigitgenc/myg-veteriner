@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Sayılarla MYG | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="istatistik" data-kok="../" data-baslik="Sayılarla MYG" data-aciklama="İstatistik sayfasındaki sayılar ve grafik verileri" data-site="sayilarla-myg.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <form class="myg-form adm-form" id="ist-formu" novalidate>
+                    <section class="adm-panel" aria-labelledby="ozet-baslik">
+                        <div class="adm-panel-baslik"><div><h2 id="ozet-baslik">Özet sayılar</h2><p>Sayfanın üstündeki altı sayı; ilk dördü ana sayfada da görünür.</p></div>
+                            <div class="alan mb-0" style="min-width:220px"><label for="ist-tarih">Verilerin tarihi</label><input id="ist-tarih" type="date"></div></div>
+                        <div id="ist-sayaclar"></div>
+                    </section>
+                    <div class="adm-izgara">
+                        <section class="adm-panel s-6" aria-labelledby="y-baslik">
+                            <h2 id="y-baslik" class="mb-10">Yıllara göre muayene</h2>
+                            <div style="position:relative;height:200px" class="mb-20"><canvas id="onizleme-yillik" role="img" aria-label="Yıllık muayene önizlemesi"></canvas></div>
+                            <div id="ist-yillik"></div>
+                        </section>
+                        <section class="adm-panel s-6" aria-labelledby="a-baslik">
+                            <h2 id="a-baslik" class="mb-10">2026 aylık muayene ve acil</h2>
+                            <div style="position:relative;height:200px" class="mb-20"><canvas id="onizleme-aylik" role="img" aria-label="Aylık muayene önizlemesi"></canvas></div>
+                            <div id="ist-aylik"></div>
+                        </section>
+                        <section class="adm-panel s-6" aria-labelledby="t-baslik"><h2 id="t-baslik" class="mb-10">Hasta türü dağılımı (%)</h2><p class="bolum-not" id="tur-toplam"></p><div id="ist-tur"></div></section>
+                        <section class="adm-panel s-6" aria-labelledby="p-baslik"><h2 id="p-baslik" class="mb-10">Ekip (kişi)</h2><div id="ist-personel"></div></section>
+                        <section class="adm-panel s-6" aria-labelledby="h-baslik"><h2 id="h-baslik" class="mb-10">Hizmetlere göre işlem</h2><div id="ist-hizmet"></div></section>
+                        <section class="adm-panel s-6" aria-labelledby="m-baslik"><h2 id="m-baslik" class="mb-10">Memnuniyet anketi (0–5)</h2><div id="ist-memnuniyet"></div></section>
+                    </div>
+                    <div class="adm-panel mt-30" style="position:sticky;bottom:12px;z-index:5;display:flex;gap:12px;align-items:center;padding:16px 24px">
+                        <button type="submit" class="myg-btn">Tüm istatistikleri kaydet</button>
+                        <a class="adm-btn-metin" href="../sayilarla-myg.html" target="_blank" rel="noopener">Sayılarla MYG sayfasını aç</a>
+                    </div>
+                </form>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/vendor/chart.min.js"></script>
+    <script src="../assets/js/myg/admin-istatistik.js"></script>
+</body>
+</html>

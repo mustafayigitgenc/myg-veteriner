@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Kurumsal sayfalar | MYG Yönetim Paneli</title>
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#13293d">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="../assets/css/myg.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm" data-sayfa="sayfalar" data-kok="../" data-baslik="Kurumsal sayfalar" data-aciklama="Hakkımızda, Misyon &amp; Vizyon ve iletişim bilgileri" data-site="hakkimizda.html">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="adm-kabuk">
+        <aside class="adm-yan" id="adm-yan"></aside>
+        <div class="adm-ana">
+            <header class="adm-ust" id="adm-ust"></header>
+            <main class="adm-icerik" id="icerik" tabindex="-1">
+                <div class="adm-sekmeler" role="tablist" aria-label="Sayfa seçimi">
+                    <button type="button" role="tab" id="sekme-hakkimizda" aria-controls="panel-hakkimizda" aria-selected="true">Hakkımızda</button>
+                    <button type="button" role="tab" id="sekme-misyon" aria-controls="panel-misyon" aria-selected="false" tabindex="-1">Misyon & Vizyon</button>
+                    <button type="button" role="tab" id="sekme-iletisim" aria-controls="panel-iletisim" aria-selected="false" tabindex="-1">İletişim ve firma bilgileri</button>
+                </div>
+
+                <section class="adm-panel" role="tabpanel" id="panel-hakkimizda" aria-labelledby="sekme-hakkimizda">
+                    <form class="myg-form adm-form" data-kaydet="hakkimizda" novalidate>
+                        <div class="alan"><label for="hk-baslik">Bölüm başlığı</label><input id="hk-baslik" type="text" maxlength="80"></div>
+                        <div class="alan"><label for="hk-metin">Hikâyemiz</label><textarea id="hk-metin" rows="8"></textarea><p class="yardim">Paragrafları boş bir satırla ayırın. İlk paragraf ana sayfada da görünür.</p></div>
+                        <hr class="adm-ayirici">
+                        <h2 class="alt-baslik">Hekimler</h2>
+                        <p class="bolum-not">Hakkımızda sayfasında ve ana sayfada gösterilir.</p>
+                        <div id="hk-ekip"></div>
+                        <div class="adm-form-alt"><button type="submit" class="myg-btn">Hakkımızda sayfasını kaydet</button><a class="adm-btn-metin" href="../hakkimizda.html" target="_blank" rel="noopener">Sayfayı aç</a></div>
+                    </form>
+                </section>
+
+                <section class="adm-panel" role="tabpanel" id="panel-misyon" aria-labelledby="sekme-misyon" hidden>
+                    <form class="myg-form adm-form" data-kaydet="misyonVizyon" novalidate>
+                        <div class="alan"><label for="mv-misyon">Misyon</label><textarea id="mv-misyon" rows="3"></textarea></div>
+                        <div class="alan"><label for="mv-vizyon">Vizyon</label><textarea id="mv-vizyon" rows="3"></textarea></div>
+                        <hr class="adm-ayirici">
+                        <h2 class="alt-baslik">Kendimize koyduğumuz kurallar</h2>
+                        <p class="bolum-not">Misyon & Vizyon sayfasında liste olarak görünür.</p>
+                        <div id="mv-kurallar"></div>
+                        <div class="adm-form-alt"><button type="submit" class="myg-btn">Misyon & Vizyon sayfasını kaydet</button><a class="adm-btn-metin" href="../misyon-vizyon.html" target="_blank" rel="noopener">Sayfayı aç</a></div>
+                    </form>
+                </section>
+
+                <section class="adm-panel" role="tabpanel" id="panel-iletisim" aria-labelledby="sekme-iletisim" hidden>
+                    <form class="myg-form adm-form" data-kaydet="site" novalidate>
+                        <p class="bolum-not">Bu bilgiler header, footer ve İletişim sayfasında kullanılır.</p>
+                        <div class="alan"><label for="s-tanitim">Kısa tanıtım (footer)</label><textarea id="s-tanitim" rows="2"></textarea></div>
+                        <div class="alan"><label for="s-adres">Açık adres</label><input id="s-adres" type="text"></div>
+                        <div class="form-satir">
+                            <div class="alan"><label for="s-harita">Haritada aranacak konum</label><input id="s-harita" type="text"><p class="yardim">Google Haritalar bu metni arayıp işaretler.</p></div>
+                            <div class="alan"><label for="s-yol">Yol tarifi notu</label><input id="s-yol" type="text"></div>
+                        </div>
+                        <div class="form-satir">
+                            <div class="alan"><label for="s-tel">Telefon</label><input id="s-tel" type="tel"></div>
+                            <div class="alan"><label for="s-acil">Acil hat</label><input id="s-acil" type="tel"></div>
+                        </div>
+                        <div class="alan"><label for="s-eposta">Genel e-posta</label><input id="s-eposta" type="email"></div>
+                        <hr class="adm-ayirici">
+                        <h2 class="alt-baslik">Müşteri ilişkileri temsilcisi</h2>
+                        <p class="bolum-not">İletişim formundaki şikâyet ve öneriler bu adrese gönderilir.</p>
+                        <div class="form-satir">
+                            <div class="alan"><label for="s-mi-ad">Ad soyad</label><input id="s-mi-ad" type="text"></div>
+                            <div class="alan"><label for="s-mi-eposta">E-posta</label><input id="s-mi-eposta" type="email" aria-describedby="s-mi-eposta-hata"><p class="hata" id="s-mi-eposta-hata"></p></div>
+                        </div>
+                        <hr class="adm-ayirici">
+                        <h2 class="alt-baslik">Çalışma saatleri</h2>
+                        <div id="s-saatler"></div>
+                        <hr class="adm-ayirici">
+                        <h2 class="alt-baslik">Sosyal medya</h2>
+                        <div id="s-sosyal"></div>
+                        <div class="adm-form-alt"><button type="submit" class="myg-btn">Firma bilgilerini kaydet</button><a class="adm-btn-metin" href="../iletisim.html" target="_blank" rel="noopener">İletişim sayfasını aç</a></div>
+                    </form>
+                </section>
+
+            </main>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/myg/data.js"></script>
+    <script src="../assets/js/myg/store.js"></script>
+    <script src="../assets/js/myg/admin-ortak.js"></script>
+    <script src="../assets/js/myg/admin-sayfalar.js"></script>
+</body>
+</html>

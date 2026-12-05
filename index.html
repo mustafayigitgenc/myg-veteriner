@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ana Sayfa | MYG Veteriner Kliniği</title>
+    <meta name="description" content="İzmit&#x27;te 7/24 acil servis, cerrahi, aşılama, laboratuvar, pet kuaför ve pet otel hizmeti veren veteriner kliniği.">
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#0f766e">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="assets/css/myg.css">
+</head>
+<body data-sayfa="anasayfa">
+    <!-- Header: assets/js/myg/layout.js tarafından tüm sayfalarda aynı şekilde oluşturulur -->
+    <header id="myg-header"></header>
+    <main id="icerik" tabindex="-1">
+        <h1 class="sr-only">MYG Veteriner Kliniği, İzmit</h1>
+
+        <!-- 1. Slider: otomatik ilerler, her slayt bir hizmetin detay sayfasına gider -->
+        <section class="slider-area myg-hero" aria-roledescription="carousel" aria-label="Öne çıkan hizmetler">
+            <div class="slider-active" id="anasayfa-slider"></div>
+            <div class="container">
+                <div class="myg-hero-alt">
+                    <div class="myg-hero-ilerleme" aria-hidden="true"><span></span></div>
+                    <span class="myg-hero-sayac" aria-live="polite"></span>
+                    <div class="myg-hero-kontrol"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Bilgi şeridi -->
+        <section class="myg-serit" aria-label="Hızlı iletişim bilgileri">
+            <div class="container"><div class="row" id="anasayfa-serit"></div></div>
+        </section>
+
+        <!-- 3. Duyurular / kampanyalar / fırsatlar (ilan panosu) -->
+        <section class="myg-bolum" aria-labelledby="duyurular-baslik">
+            <div class="container">
+                <div class="myg-bolum-baslik">
+                    <div>
+                        <h2 id="duyurular-baslik">Duyurular</h2>
+                        <p>Son eklenen en üstte. Ekli formlar ve afişler duyurunun içinde.</p>
+                    </div>
+                    <a class="myg-btn myg-btn-ikincil" href="duyurular.html">Daha Fazla<span class="sr-only"> duyuru</span></a>
+                </div>
+                <div class="myg-pano" id="anasayfa-duyurular"></div>
+            </div>
+        </section>
+
+        <!-- 4. Hizmetler (fiyat panosu) -->
+        <section class="myg-bolum myg-nane" aria-labelledby="hizmetler-baslik">
+            <div class="container">
+                <div class="myg-bolum-baslik">
+                    <div>
+                        <h2 id="hizmetler-baslik">Fiyat listesi</h2>
+                        <p>Başlangıç ücretleri, KDV dahil. Kesin ücreti muayeneden sonra yazılı olarak veriyoruz.</p>
+                    </div>
+                    <a class="myg-metin-link" href="hizmetlerimiz.html">Hizmetlerin ayrıntıları</a>
+                </div>
+                <div class="myg-fiyat-liste" id="anasayfa-hizmetler"></div>
+            </div>
+        </section>
+
+        <!-- 5. Hakkımızda özeti -->
+        <section class="myg-bolum" aria-labelledby="hakkimizda-baslik">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-50 mb-lg-0">
+                        <div class="myg-hakkimizda-gorsel">
+                            <img src="assets/img/myg/dis-3.jpg" alt="İki hekimimiz kliniğin bekleme salonunda bir kediyle" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 pl-lg-5">
+                        <h2 id="hakkimizda-baslik" class="anasayfa-hakkimizda-baslik mb-20"></h2>
+                        <p class="anasayfa-hakkimizda-metin"></p>
+                        <ul class="myg-ekip-mini" id="anasayfa-ekip" aria-label="Hekimlerimizden bazıları"></ul>
+                        <a class="myg-btn" href="hakkimizda.html">Klinik ve ekip hakkında</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Sayılarla MYG özeti -->
+        <section class="myg-sayilar" aria-labelledby="sayilar-baslik">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-40 mb-lg-0">
+                        <h2 id="sayilar-baslik">Bu yıl klinikte</h2>
+                        <p>1 Ocak – 31 Ekim 2026 arası kayıtlarımızdan.</p>
+                        <a class="myg-metin-link" href="sayilarla-myg.html">Grafiklerin tamamı</a>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row" id="anasayfa-sayaclar"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Hasta sahibi yorumları -->
+        <section class="myg-bolum" aria-labelledby="yorumlar-baslik">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 mb-30">
+                        <h2 id="yorumlar-baslik">Hasta sahiplerinden</h2>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="h1-testimonial-active myg-yorumlar" id="anasayfa-yorumlar"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Acil durum bandı -->
+        <section class="myg-acil" aria-labelledby="acil-baslik">
+            <div class="container">
+                <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between">
+                    <div class="mb-20 mb-lg-0">
+                        <h2 id="acil-baslik">Acil durumda önce arayın</h2>
+                        <p>Yolda olduğunuzu bilirsek hazırlığa başlarız. Zehirlenmede kusturmaya çalışmayın, ambalajı yanınızda getirin.</p>
+                    </div>
+                    <a class="myg-btn" id="anasayfa-acil" href="#"><i class="fas fa-phone" aria-hidden="true"></i> Acil hattı ara</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer: layout.js -->
+    <footer id="myg-footer"></footer>
+
+    <!-- Şablon (PetCare) kütüphaneleri -->
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <!-- MYG içerik yönetimi katmanı -->
+    <script src="assets/js/myg/data.js"></script>
+    <script src="assets/js/myg/store.js"></script>
+    <script src="assets/js/myg/layout.js"></script>
+    <script src="assets/js/myg/duyuru-modal.js"></script>
+    <script src="assets/js/myg/sayfa-anasayfa.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/myg/ortak.js"></script>
+</body>
+</html>

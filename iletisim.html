@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>İletişim | MYG Veteriner Kliniği</title>
+    <meta name="description" content="Adres, telefon, harita ve şikayet-öneri formu.">
+    <meta name="author" content="Mustafa Yiğit Genç (241307022)">
+    <meta name="theme-color" content="#0f766e">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo/ikon.svg">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/myg-fontlar.css">
+    <link rel="stylesheet" href="assets/css/myg.css">
+</head>
+<body data-sayfa="iletisim">
+    <!-- Header: assets/js/myg/layout.js tarafından tüm sayfalarda aynı şekilde oluşturulur -->
+    <header id="myg-header"></header>
+    <main id="icerik" tabindex="-1">
+        <div id="myg-sayfa-basligi" data-baslik="İletişim" data-gorsel="assets/img/myg/kopek-2.jpg" data-aciklama="Telefon, adres ve yol tarifi. Şikâyet ve önerileriniz doğrudan müşteri ilişkilerine gider."></div>
+        <!-- Ulaşım bilgileri ve harita -->
+        <section class="myg-bolum" aria-labelledby="ulasim-baslik">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 mb-50 mb-lg-0">
+                        <h2 id="ulasim-baslik" class="sr-only">Ulaşım bilgileri</h2>
+                        <div class="myg-iletisim-blok">
+                            <span class="etiket">Telefon</span>
+                            <a class="buyuk-tel" id="il-tel" href="#"></a>
+                        </div>
+                        <div class="myg-iletisim-blok acil">
+                            <span class="etiket">Acil hat, her gün 24 saat</span>
+                            <a class="buyuk-tel" id="il-acil" href="#"></a>
+                        </div>
+                        <div class="myg-iletisim-blok">
+                            <span class="etiket">Adres</span>
+                            <address id="il-adres"></address>
+                            <p class="kucuk-not" id="il-yol"></p>
+                        </div>
+                        <div class="myg-iletisim-blok">
+                            <span class="etiket">E-posta</span>
+                            <p class="mb-0"><a id="il-eposta" href="#"></a></p>
+                        </div>
+                        <div class="myg-iletisim-blok">
+                            <span class="etiket">Çalışma saatleri</span>
+                            <dl class="myg-saat-tablo" id="il-saatler"></dl>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="myg-harita" id="harita">
+                            <iframe id="harita-iframe" title="MYG Veteriner Kliniği'nin Google Haritalar'daki konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                            <div class="myg-harita-kart">
+                                <strong>MYG Veteriner Kliniği</strong>
+                                <span>Hürriyet Cad. No: 41, İzmit</span>
+                                <a class="myg-btn myg-btn-kucuk" id="yol-tarifi" href="#" target="_blank" rel="noopener">Yol tarifi al</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Şikâyet, öneri ve randevu formu -->
+        <section class="myg-bolum myg-nane" id="form" aria-labelledby="form-baslik">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-40">
+                        <h2 id="form-baslik">Bize yazın</h2>
+                        <p>Şikâyet, öneri, soru ya da randevu talebi. Formu gönderdiğinizde mesajınız e-posta olarak müşteri ilişkileri temsilcimize iletilir.</p>
+                        <div class="myg-temsilci" id="temsilci"></div>
+                        <p class="kucuk-not">Hafta içi gelen mesajlara en geç iki iş günü içinde dönüyoruz. Acil durumlar için formu değil, acil hattı kullanın.</p>
+                    </div>
+                    <div class="col-lg-7 offset-lg-1">
+                        <!-- Sunucu kodu yok: JavaScript kapalıysa form doğrudan e-posta istemcisini açar (mailto) -->
+                        <form class="myg-form" id="iletisim-formu" action="mailto:musteri@mygveteriner.com.tr" method="post" enctype="text/plain" novalidate>
+                            <fieldset class="myg-konu">
+                                <legend>Konu</legend>
+                                <div class="secenekler">
+                                    <label><input type="radio" name="konu" value="sikayet" checked><span>Şikâyet</span></label>
+                                    <label><input type="radio" name="konu" value="oneri"><span>Öneri</span></label>
+                                    <label><input type="radio" name="konu" value="soru"><span>Soru</span></label>
+                                    <label><input type="radio" name="konu" value="randevu"><span>Randevu talebi</span></label>
+                                </div>
+                            </fieldset>
+
+                            <div class="form-satir">
+                                <div class="alan">
+                                    <label for="f-ad">Adınız soyadınız</label>
+                                    <input id="f-ad" name="ad" type="text" autocomplete="name" required aria-describedby="f-ad-hata">
+                                    <p class="hata" id="f-ad-hata"></p>
+                                </div>
+                                <div class="alan">
+                                    <label for="f-eposta">E-posta adresiniz</label>
+                                    <input id="f-eposta" name="eposta" type="email" autocomplete="email" required aria-describedby="f-eposta-hata">
+                                    <p class="hata" id="f-eposta-hata"></p>
+                                </div>
+                            </div>
+                            <div class="alan">
+                                <label for="f-tel">Telefon <span class="istege-bagli">isteğe bağlı</span></label>
+                                <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" aria-describedby="f-tel-hata">
+                                <p class="hata" id="f-tel-hata"></p>
+                            </div>
+
+                            <div class="randevu-alanlari" id="randevu-alanlari" hidden>
+                                <div class="form-satir">
+                                    <div class="alan">
+                                        <label for="f-hizmet">Hizmet</label>
+                                        <select id="f-hizmet" name="hizmet"></select>
+                                    </div>
+                                    <div class="alan">
+                                        <label for="f-tarih">İstediğiniz gün</label>
+                                        <input id="f-tarih" name="tarih" type="date" aria-describedby="f-tarih-hata">
+                                        <p class="hata" id="f-tarih-hata"></p>
+                                    </div>
+                                </div>
+                                <div class="alan">
+                                    <label for="f-dost">Dostunuzun adı ve türü</label>
+                                    <input id="f-dost" name="dost" type="text" placeholder="Örneğin: Zeytin, 3 yaşında tekir kedi">
+                                </div>
+                            </div>
+
+                            <div class="alan">
+                                <label for="f-baslik">Başlık</label>
+                                <input id="f-baslik" name="baslik" type="text" maxlength="90" required aria-describedby="f-baslik-hata">
+                                <p class="hata" id="f-baslik-hata"></p>
+                            </div>
+                            <div class="alan">
+                                <label for="f-icerik">Mesajınız</label>
+                                <textarea id="f-icerik" name="icerik" rows="6" maxlength="1500" required aria-describedby="f-icerik-hata f-icerik-sayac"></textarea>
+                                <div class="alan-alt"><p class="hata" id="f-icerik-hata"></p><span class="sayac" id="f-icerik-sayac">0 / 1500</span></div>
+                            </div>
+
+                            <div class="alan onay">
+                                <label class="kutucuk"><input type="checkbox" id="f-kvkk" name="kvkk" required aria-describedby="f-kvkk-hata"><span>Bilgilerimin yalnızca bu talebe dönüş yapmak için kullanılmasını kabul ediyorum. <a href="#kvkk" id="kvkk-ac">Aydınlatma metni</a></span></label>
+                                <p class="hata" id="f-kvkk-hata"></p>
+                            </div>
+                            <div id="kvkk" class="myg-kvkk" hidden>
+                                <p>6698 sayılı KVKK kapsamında; adınız, iletişim bilgileriniz ve mesajınız yalnızca talebinize yanıt vermek amacıyla MYG Veteriner Kliniği tarafından işlenir, üçüncü kişilerle paylaşılmaz ve talebiniz sonuçlandıktan bir yıl sonra silinir. Haklarınız için info@mygveteriner.com.tr adresine yazabilirsiniz.</p>
+                            </div>
+
+                            <div class="gonder-satir">
+                                <button type="submit" class="myg-btn" id="gonder">Gönder</button>
+                                <span class="alici" id="alici-bilgi"></span>
+                            </div>
+                        </form>
+
+                        <!-- Gönderim sonrası: iletim fişi -->
+                        <div class="myg-fis" id="iletim-fisi" hidden tabindex="-1" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer: layout.js -->
+    <footer id="myg-footer"></footer>
+
+    <!-- Şablon (PetCare) kütüphaneleri -->
+    <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/animated.headline.js"></script>
+    <script src="assets/js/jquery.magnific-popup.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <!-- MYG içerik yönetimi katmanı -->
+    <script src="assets/js/myg/data.js"></script>
+    <script src="assets/js/myg/store.js"></script>
+    <script src="assets/js/myg/layout.js"></script>
+    <script src="assets/js/myg/sayfa-iletisim.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/myg/ortak.js"></script>
+</body>
+</html>
