@@ -696,3 +696,14 @@ a.myg-serit-oge:hover { color: var(--pirinc); }
   .header-area .main-header .main-menu > nav > ul > li.active > a::after { left: 10px; right: 10px; }
   .myg-header-tel { padding: 11px 16px; font-size: 15px; }
 }
+.myg-hero-durdur { width: 34px; height: 34px; border-radius: 50%; border: 0; background: transparent; color: var(--murekkep); font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background .15s; }
+.myg-hero-durdur:hover { background: var(--nane-koyu); }
+.myg-hero-kontrol .slick-dots { align-items: center; }
+.myg-hero-kontrol .slick-dots li { display: flex; margin: 0; line-height: 0; height: auto; width: auto; }
+@media (max-width: 575px) {
+  .myg-hero-alt { gap: 10px; }
+  .myg-hero-ilerleme { flex-basis: 56px; }
+  .myg-hero-kontrol { gap: 6px; }
+  .myg-hero-kontrol .slick-prev, .myg-hero-kontrol .slick-next { width: 40px; height: 40px; }
+  .myg-hero-kontrol .slick-dots { margin-left: 2px; }
+}

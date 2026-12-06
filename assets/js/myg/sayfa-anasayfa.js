@@ -40,12 +40,41 @@
     void $cubuk[0].offsetWidth;            // animasyonu baştan başlatmak için
     $cubuk.addClass("calisiyor");
   }
+  var $durdur = $(".myg-hero-durdur"), elleDurdu = false, klavyeDurdu = false;
+  function durumuGoster() {
+    var durdu = elleDurdu || klavyeDurdu;
+    $cubuk.toggleClass("durdu", durdu);
+    $durdur.attr({ "aria-pressed": String(elleDurdu), "aria-label": elleDurdu ? "Slaytları başlat" : "Slaytları durdur", title: elleDurdu ? "Başlat" : "Durdur" })
+           .find("i").attr("class", elleDurdu ? "fas fa-play" : "fas fa-pause");
+  }
   $slider.on("init afterChange", function (e, slick) {
     $sayac.text((slick.currentSlide + 1) + " / " + slick.slideCount);
     cubuguBaslat();
+    durumuGoster();
   });
-  $slider.on("mouseenter focusin", function () { $cubuk.addClass("durdu"); })
-         .on("mouseleave focusout", function () { $cubuk.removeClass("durdu"); });
+  /* Durdur / başlat düğmesi (WCAG 2.2.2: kendiliğinden hareket eden içerik durdurulabilmeli) */
+  $durdur.on("click", function () {
+    elleDurdu = !elleDurdu;
+    if (elleDurdu) { $slider.slick("slickPause"); }
+    else { $slider.slick("slickPlay"); cubuguBaslat(); }
+    durumuGoster();
+  });
+  /* Klavyeyle slayt içine gelinince durur, çıkınca devam eder. Fareyle tıklama durdurmaz. */
+  /* jQuery 1.12'nin focusin olayı güncel Chrome'da tetiklenmediği için yerel dinleyici kullanılıyor */
+  if ($slider[0]) {
+    $slider[0].addEventListener("focusin", function (e) {
+      var gorunur = false;
+      try { gorunur = e.target.matches(":focus-visible"); } catch (x) {}
+      if (gorunur && !klavyeDurdu) { klavyeDurdu = true; $slider.slick("slickPause"); durumuGoster(); }
+    });
+    $slider[0].addEventListener("focusout", function (e) {
+      if (klavyeDurdu && !$slider[0].contains(e.relatedTarget)) {
+        klavyeDurdu = false;
+        if (!elleDurdu) { $slider.slick("slickPlay"); cubuguBaslat(); }
+        durumuGoster();
+      }
+    });
+  }
 
   /* ---------- 2. Bilgi şeridi ---------- */
   var saat = site.calismaSaatleri;

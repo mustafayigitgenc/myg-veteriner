@@ -55,8 +55,9 @@
       BasicSlider.slick({
         autoplay: true,
         autoplaySpeed: 5000,   // MYG: 5 sn'de bir otomatik ilerler
-        pauseOnHover: true,
-        pauseOnFocus: true,
+        pauseOnHover: false,   // MYG: fare üzerindeyken donmasın; durdurma düğmesi var
+        pauseOnFocus: false,   // MYG: tıklanan nokta/ok odakta kalınca donuyordu
+        pauseOnDotsHover: false,
         dots: true,
         fade: true,
         speed: 600,
