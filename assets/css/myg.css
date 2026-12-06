@@ -672,3 +672,27 @@ a.myg-serit-oge:hover { color: var(--pirinc); }
 .myg-olcer .puan { font-weight: 800; font-size: 18px; color: var(--murekkep); text-align: right; font-variant-numeric: tabular-nums; }
 @media (max-width: 575px) { .myg-olcer li { grid-template-columns: 1fr 44px; gap: 6px 12px; } .myg-olcer .ad { grid-column: 1 / -1; } }
 .myg-footer-alt .ayrac { color: #4d6577; margin: 0 6px; }
+
+/* Menü tek satırda kalsın (1200 px ve üstü, %125 ölçekli ekranlar dahil) */
+.header-area .main-header .main-menu { margin-right: 0 !important; flex: 1 1 auto; min-width: 0; }
+.header-area .main-header .main-menu #navigation { display: flex; flex-wrap: nowrap; justify-content: center; white-space: nowrap; }
+.myg-header-satir .logo { flex: 0 0 auto; }
+.myg-header-tel { flex: 0 0 auto; }
+@media (max-width: 1439px) {
+  .header-area .main-header .main-menu ul li a { padding-left: 9px; padding-right: 9px; font-size: 15.5px; }
+  .header-sticky.sticky-bar.sticky .main-menu ul li a { padding-left: 9px !important; padding-right: 9px !important; }
+  .header-area .main-header .main-menu > nav > ul > li.active > a::after { left: 9px; right: 9px; }
+  .header-area .logo img { height: 48px; }
+}
+@media (max-width: 1279px) {
+  .header-area .main-header .main-menu ul li a { padding-left: 7px; padding-right: 7px; font-size: 15px; }
+  .header-sticky.sticky-bar.sticky .main-menu ul li a { padding-left: 7px !important; padding-right: 7px !important; }
+  .header-area .main-header .main-menu > nav > ul > li.active > a::after { left: 7px; right: 7px; }
+  .header-area .logo img { height: 44px; }
+}
+@media (min-width: 1500px) and (max-width: 1679px) {
+  .header-area .main-header .main-menu ul li a { padding-left: 10px; padding-right: 10px; }
+  .header-sticky.sticky-bar.sticky .main-menu ul li a { padding-left: 10px !important; padding-right: 10px !important; }
+  .header-area .main-header .main-menu > nav > ul > li.active > a::after { left: 10px; right: 10px; }
+  .myg-header-tel { padding: 11px 16px; font-size: 15px; }
+}
