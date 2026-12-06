@@ -696,8 +696,10 @@ a.myg-serit-oge:hover { color: var(--pirinc); }
   .header-area .main-header .main-menu > nav > ul > li.active > a::after { left: 10px; right: 10px; }
   .myg-header-tel { padding: 11px 16px; font-size: 15px; }
 }
-.myg-hero-durdur { width: 34px; height: 34px; border-radius: 50%; border: 0; background: transparent; color: var(--murekkep); font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background .15s; }
-.myg-hero-durdur:hover { background: var(--nane-koyu); }
+.myg-hero-alt button.myg-hero-durdur { -webkit-appearance: none; appearance: none; display: inline-flex; align-items: center; gap: 9px; margin: 0 -8px; padding: 7px 12px 7px 10px; border: 0 !important; border-radius: 999px; background: transparent !important; box-shadow: none !important; color: var(--murekkep); font: inherit; cursor: pointer; transition: background-color .15s; }
+.myg-hero-alt button.myg-hero-durdur:hover { background: var(--nane-koyu) !important; }
+.myg-hero-durdur i { width: 10px; font-size: 10px; color: var(--metin); opacity: .6; transition: opacity .15s, color .15s; }
+.myg-hero-durdur:hover i, .myg-hero-durdur[aria-pressed="true"] i { opacity: 1; color: var(--petrol); }
 .myg-hero-kontrol .slick-dots { align-items: center; }
 .myg-hero-kontrol .slick-dots li { display: flex; margin: 0; line-height: 0; height: auto; width: auto; }
 @media (max-width: 575px) {
